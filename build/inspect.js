@@ -1,0 +1,12 @@
+const fs = require('fs');
+const s = fs.readFileSync('.', 'utf8');
+const re = /<script(?![^>]*type="application\/json")[^>]*>([\s\S]*?)<\/script>/g;
+let m, apps = [];
+while ((m = re.exec(s))) apps.push(m[1]);
+console.log('scripts:', apps.map(a => a.length));
+const app = apps.find(a => a.includes('viewOverview'));
+const L = app.split('\n');
+console.log('lines', L.length, 'has function ex:', app.includes('function ex('));
+L.forEach((l, i) => { if (l.includes('function ex(')) console.log('def at line', i + 1); });
+console.log('--- around 1151');
+for (let i = 1146; i < 1154; i++) console.log(i + 1, ':', (L[i] || '').slice(0, 240));

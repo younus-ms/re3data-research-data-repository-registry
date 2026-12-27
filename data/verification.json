@@ -1,0 +1,301 @@
+{
+ "checked": 48,
+ "matched": 48,
+ "failed": [],
+ "visible": {
+  "overview shows total": true,
+  "overview shows Egypt zero": true
+ },
+ "checks": [
+  {
+   "figure": "aaa",
+   "independent": 124,
+   "page": 124,
+   "ok": true
+  },
+  {
+   "figure": "api",
+   "independent": 1673,
+   "page": 1673,
+   "ok": true
+  },
+  {
+   "figure": "cc",
+   "independent": 2011,
+   "page": 2011,
+   "ok": true
+  },
+  {
+   "figure": "cert",
+   "independent": 257,
+   "page": 257,
+   "ok": true
+  },
+  {
+   "figure": "closed2026",
+   "independent": 83,
+   "page": 83,
+   "ok": true
+  },
+  {
+   "figure": "countries",
+   "independent": 77,
+   "page": 77,
+   "ok": true
+  },
+  {
+   "figure": "country_CAN",
+   "independent": 365,
+   "page": 365,
+   "ok": true
+  },
+  {
+   "figure": "country_DEU",
+   "independent": 526,
+   "page": 526,
+   "ok": true
+  },
+  {
+   "figure": "country_ETH",
+   "independent": 2,
+   "page": 2,
+   "ok": true
+  },
+  {
+   "figure": "country_GBR",
+   "independent": 237,
+   "page": 237,
+   "ok": true
+  },
+  {
+   "figure": "country_IRN",
+   "independent": 1,
+   "page": 1,
+   "ok": true
+  },
+  {
+   "figure": "country_ISR",
+   "independent": 1,
+   "page": 1,
+   "ok": true
+  },
+  {
+   "figure": "country_KEN",
+   "independent": 3,
+   "page": 3,
+   "ok": true
+  },
+  {
+   "figure": "country_LBN",
+   "independent": 2,
+   "page": 2,
+   "ok": true
+  },
+  {
+   "figure": "country_NGA",
+   "independent": 1,
+   "page": 1,
+   "ok": true
+  },
+  {
+   "figure": "country_SAU",
+   "independent": 2,
+   "page": 2,
+   "ok": true
+  },
+  {
+   "figure": "country_TUR",
+   "independent": 4,
+   "page": 4,
+   "ok": true
+  },
+  {
+   "figure": "country_USA",
+   "independent": 1030,
+   "page": 1030,
+   "ok": true
+  },
+  {
+   "figure": "country_ZAF",
+   "independent": 22,
+   "page": 22,
+   "ok": true
+  },
+  {
+   "figure": "cum2020",
+   "independent": 2643,
+   "page": 2643,
+   "ok": true
+  },
+  {
+   "figure": "doi",
+   "independent": 1269,
+   "page": 1269,
+   "ok": true
+  },
+  {
+   "figure": "dup_names",
+   "independent": 4,
+   "page": 4,
+   "ok": true
+  },
+  {
+   "figure": "eec",
+   "independent": 171,
+   "page": 171,
+   "ok": true
+  },
+  {
+   "figure": "egypt_online",
+   "independent": 0,
+   "page": 0,
+   "ok": true
+  },
+  {
+   "figure": "egypt_records",
+   "independent": 1,
+   "page": 1,
+   "ok": true
+  },
+  {
+   "figure": "entries2011",
+   "independent": 0,
+   "page": 0,
+   "ok": true
+  },
+  {
+   "figure": "entries2014",
+   "independent": 587,
+   "page": 587,
+   "ok": true
+  },
+  {
+   "figure": "entries2026",
+   "independent": 93,
+   "page": 93,
+   "ok": true
+  },
+  {
+   "figure": "fees",
+   "independent": 349,
+   "page": 349,
+   "ok": true
+  },
+  {
+   "figure": "net2026",
+   "independent": 10,
+   "page": 10,
+   "ok": true
+  },
+  {
+   "figure": "offline",
+   "independent": 486,
+   "page": 486,
+   "ok": true
+  },
+  {
+   "figure": "online",
+   "independent": 3067,
+   "page": 3067,
+   "ok": true
+  },
+  {
+   "figure": "open",
+   "independent": 3081,
+   "page": 3081,
+   "ok": true
+  },
+  {
+   "figure": "qm",
+   "independent": 196,
+   "page": 196,
+   "ok": true
+  },
+  {
+   "figure": "records",
+   "independent": 3553,
+   "page": 3553,
+   "ok": true
+  },
+  {
+   "figure": "region_cert",
+   "independent": 5,
+   "page": 5,
+   "ok": true
+  },
+  {
+   "figure": "region_doi",
+   "independent": 24,
+   "page": 24,
+   "ok": true
+  },
+  {
+   "figure": "region_online",
+   "independent": 34,
+   "page": 34,
+   "ok": true
+  },
+  {
+   "figure": "region_open",
+   "independent": 33,
+   "page": 33,
+   "ok": true
+  },
+  {
+   "figure": "region_records",
+   "independent": 39,
+   "page": 39,
+   "ok": true
+  },
+  {
+   "figure": "start_missing",
+   "independent": 1413,
+   "page": 1413,
+   "ok": true
+  },
+  {
+   "figure": "subj_eng",
+   "independent": 849,
+   "page": 849,
+   "ok": true
+  },
+  {
+   "figure": "subj_hss",
+   "independent": 1399,
+   "page": 1399,
+   "ok": true
+  },
+  {
+   "figure": "subj_life",
+   "independent": 2049,
+   "page": 2049,
+   "ok": true
+  },
+  {
+   "figure": "subj_nat",
+   "independent": 1853,
+   "page": 1853,
+   "ok": true
+  },
+  {
+   "figure": "type_disc",
+   "independent": 2546,
+   "page": 2546,
+   "ok": true
+  },
+  {
+   "figure": "type_inst",
+   "independent": 1065,
+   "page": 1065,
+   "ok": true
+  },
+  {
+   "figure": "uploadOpen",
+   "independent": 95,
+   "page": 95,
+   "ok": true
+  }
+ ],
+ "source": "data/raw/*.xml (official re3data export, 26 Dec 2026)",
+ "method": "regex parse of the raw XML, compared with the figures the page prints in headless Chrome"
+}
