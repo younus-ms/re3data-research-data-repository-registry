@@ -2,6 +2,9 @@
 
 ![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
 
+**أسئلة يجيبها:** أي المستودعات تمنح تراخيص واضحة؟ وأي البلدان تتصدر؟
+**Questions it answers:** Which repositories grant clear licences, and which countries lead the count?
+
 ### تطبيق تحليل من سجل re3data لمستودعات بيانات البحث — ملف HTML واحد يعمل بدون إنترنت
 
 ---
@@ -125,3 +128,19 @@ See the Arabic block above; the tree is identical.
 - All numbers are Western digits in both languages so they survive a move to Excel.
 - "Download CSV" writes UTF-8 with a BOM so Arabic opens correctly in Excel.
 - The first open uses the saved default language (Arabic by default); it can be changed from the top bar or the footer.
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+# ثم افتح http://localhost:8000/re3data-Repositories.html في المتصفح
+```
+
+نفس الخطوات من شِل: السكربت يبدأ سيرفر محلي على المنفذ 8000 (غيّره بـ `PORT=9000 bash run.sh`).
+
+```bash
+bash run.sh
+# then open http://localhost:8000/re3data-Repositories.html in the browser
+```
+
+The same steps from a shell: the script starts a local server on port 8000 (change it with `PORT=9000 bash run.sh`).
