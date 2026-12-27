@@ -1,4 +1,7 @@
 # سجل مستودعات البحث — re3data research data repository registry
+
+![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
+
 ### تطبيق تحليل من سجل re3data لمستودعات بيانات البحث — ملف HTML واحد يعمل بدون إنترنت
 
 ---
